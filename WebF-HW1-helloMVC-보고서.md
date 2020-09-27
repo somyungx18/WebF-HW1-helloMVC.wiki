@@ -1,4 +1,4 @@
-# <Register 기능 추가하기>
+# <Register 기능 추가하기> - 1871127 성소명
 
 
 ### registerForm.jsp 생성
